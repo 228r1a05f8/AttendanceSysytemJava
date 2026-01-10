@@ -1,0 +1,2 @@
+Student Name: John | Attendance: Present
+Student Name: Alice | Attendance: Absent
